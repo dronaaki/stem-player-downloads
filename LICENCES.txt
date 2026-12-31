@@ -1,4 +1,4 @@
-Stem Player uses the following open-source work.
+Weku Stem Player uses the following open-source work.
 
 Spleeter (Quick split): software and trained model by Deezer Research. Copyright (c) 2019-present, Deezer SA.
 Hybrid Transformer Demucs (Best quality): network design by Meta Research. Copyright (c) Meta Platforms, Inc. and affiliates.
